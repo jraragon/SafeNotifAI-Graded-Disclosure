@@ -1,0 +1,114 @@
+experto hecho
+rep 0
+rep 1
+rep 2
+rep 3
+rep 4
+rep 5
+rep 6
+rep 7
+rep 8
+rep 9
+rep 10
+rep 11
+rep 12
+rep 13
+rep 14
+rep 15
+rep 16
+rep 17
+rep 18
+rep 19
+tipo         aleatorio  consecuentes permutados  experto (v2)
+P40   count     20.000                   20.000        10.000
+      mean       0.603                    0.572         0.751
+      std        0.135                    0.177         0.010
+      min        0.370                    0.205         0.735
+      25%        0.506                    0.433         0.743
+      50%        0.633                    0.638         0.754
+      75%        0.724                    0.701         0.758
+      max        0.760                    0.771         0.764
+cap40 count     20.000                   20.000        10.000
+      mean       0.608                    0.589         0.736
+      std        0.130                    0.161         0.008
+      min        0.371                    0.223         0.724
+      25%        0.546                    0.496         0.731
+      50%        0.662                    0.634         0.735
+      75%        0.703                    0.712         0.741
+      max        0.750                    0.747         0.750
+P30   count     20.000                   20.000        10.000
+      mean       0.587                    0.551         0.751
+      std        0.128                    0.214         0.010
+      min        0.370                    0.028         0.735
+      25%        0.481                    0.422         0.743
+      50%        0.593                    0.638         0.754
+      75%        0.701                    0.701         0.758
+      max        0.750                    0.762         0.764
+cap30 count     20.000                   20.000        10.000
+      mean       0.577                    0.559         0.726
+      std        0.116                    0.192         0.003
+      min        0.371                    0.040         0.722
+      25%        0.464                    0.485         0.724
+      50%        0.617                    0.633         0.727
+      75%        0.660                    0.693         0.728
+      max        0.717                    0.724         0.731
+B40   count     20.000                   20.000        10.000
+      mean       0.293                    0.267         0.323
+      std        0.050                    0.080         0.010
+      min        0.101                    0.099         0.309
+      25%        0.284                    0.253         0.318
+      50%        0.300                    0.305         0.322
+      75%        0.324                    0.316         0.329
+      max        0.330                    0.335         0.339
+N9 V01
+N9 V02
+N9 V03
+N9 V04
+N9 V05
+N9 V06
+N9 V07
+N9 V08
+N9 V09
+N9 V10
+                     P40  cap40  caida_P40  caida_cap40
+regla consecuente                                      
+V01   nada         0.763  0.736     -0.013        0.000
+V02   nada         0.761  0.752     -0.010       -0.016
+V03   aviso        0.740  0.728      0.011        0.008
+V04   aviso        0.755  0.740     -0.004       -0.004
+V05   indicador    0.747  0.734      0.004        0.002
+V06   indicador    0.756  0.737     -0.005       -0.001
+V07   alerta       0.755  0.743     -0.004       -0.007
+V08   alerta       0.733  0.730      0.018        0.006
+V09   indicador    0.758  0.750     -0.007       -0.014
+V10   aviso        0.761  0.742     -0.010       -0.006
+                      a                       b  jaccard_todos  jaccard_daninos
+                    FIS                     FIS          0.917              NaN
+                    FIS            lineal libre          0.849            0.922
+                    FIS         lineal monotono          0.890            0.942
+                    FIS supervisado (logistica)          0.745            0.854
+                    FIS    max (sistema actual)          0.754            0.871
+                    FIS         media ponderada          0.847            0.907
+                    FIS             Bayes (hgb)          0.663            0.850
+           lineal libre            lineal libre          0.851              NaN
+           lineal libre         lineal monotono          0.886            0.945
+           lineal libre supervisado (logistica)          0.720            0.841
+           lineal libre    max (sistema actual)          0.743            0.868
+           lineal libre         media ponderada          0.817            0.887
+           lineal libre             Bayes (hgb)          0.697            0.868
+        lineal monotono         lineal monotono          0.939              NaN
+        lineal monotono supervisado (logistica)          0.782            0.872
+        lineal monotono    max (sistema actual)          0.771            0.882
+        lineal monotono         media ponderada          0.882            0.917
+        lineal monotono             Bayes (hgb)          0.668            0.860
+supervisado (logistica) supervisado (logistica)          1.000              NaN
+supervisado (logistica)    max (sistema actual)          0.669            0.804
+supervisado (logistica)         media ponderada          0.797            0.854
+supervisado (logistica)             Bayes (hgb)          0.533            0.762
+   max (sistema actual)    max (sistema actual)          1.000              NaN
+   max (sistema actual)         media ponderada          0.749            0.848
+   max (sistema actual)             Bayes (hgb)          0.628            0.820
+        media ponderada         media ponderada          1.000              NaN
+        media ponderada             Bayes (hgb)          0.599            0.797
+            Bayes (hgb)             Bayes (hgb)          1.000              NaN
+FIS 20 semillas: dañinos detectados por alguna 2046 por todas 1742 de 2551

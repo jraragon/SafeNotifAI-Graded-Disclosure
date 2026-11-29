@@ -1,0 +1,494 @@
+bloque,cifra,referencia,regenerado,diferencia,tolerancia,tipo,veredicto
+N0 Tabla 5,max (sistema actual) | proteccion,0.7295178361426892,0.7295178361426892,0.0,0.0,T0 central,OK
+N0 Tabla 5,max (sistema actual) | exposicion,0.1208474202557695,0.1208474202557695,0.0,0.0,T0 central,OK
+N0 Tabla 5,max (sistema actual) | sobreexp_noe,0.3518518518518518,0.3518518518518518,0.0,0.0,T0 central,OK
+N0 Tabla 5,max (sistema actual) | exposicion_mensajes,0.3169190063207408,0.3169190063207408,0.0,0.0,T0 central,OK
+N0 Tabla 5,max (sistema actual) | llamadas,0.2614287814199618,0.2614287814199618,0.0,0.0,T0 central,OK
+N0 Tabla 5,media ponderada | proteccion,0.706781654253234,0.706781654253234,0.0,0.0,T0 central,OK
+N0 Tabla 5,media ponderada | exposicion,0.1142143172129942,0.1142143172129942,0.0,0.0,T0 central,OK
+N0 Tabla 5,media ponderada | sobreexp_noe,0.3226495726495726,0.3226495726495726,0.0,0.0,T0 central,OK
+N0 Tabla 5,media ponderada | exposicion_mensajes,0.2976627958253711,0.2976627958253711,0.0,0.0,T0 central,OK
+N0 Tabla 5,media ponderada | llamadas,0.2445979714831692,0.2445979714831692,0.0,0.0,T0 central,OK
+N0 Tabla 5,supervisado (logistica) | proteccion,0.6852214817718542,0.6852214817718542,0.0,0.0,T0 central,OK
+N0 Tabla 5,supervisado (logistica) | exposicion,0.1138284580332206,0.1138284580332206,0.0,0.0,T0 central,OK
+N0 Tabla 5,supervisado (logistica) | sobreexp_noe,0.3276353276353276,0.3276353276353276,0.0,0.0,T0 central,OK
+N0 Tabla 5,supervisado (logistica) | exposicion_mensajes,0.2727473173599882,0.2727473173599882,0.0,0.0,T0 central,OK
+N0 Tabla 5,supervisado (logistica) | llamadas,0.2118918124356901,0.2118918124356901,0.0,0.0,T0 central,OK
+N0 Tabla 5,FIS (media de 5 semillas) | proteccion,0.7480987847902784,0.7480987847902784,0.0,0.0,T0 central,OK
+N0 Tabla 5,FIS (media de 5 semillas) | exposicion,0.0820520358665294,0.0820520358665294,0.0,0.0,T0 central,OK
+N0 Tabla 5,FIS (media de 5 semillas) | sobreexp_noe,0.3190883190883191,0.3190883190883191,0.0,0.0,T0 central,OK
+N0 Tabla 5,FIS (media de 5 semillas) | exposicion_mensajes,0.3282081434661179,0.3282081434661179,0.0,0.0,T0 central,OK
+N0 Tabla 5,FIS (media de 5 semillas) | llamadas,0.4397030721740408,0.4397030721740408,0.0,0.0,T0 central,OK
+N1a/N4 honesta,FIS | IG<=0.3 | P,0.753469227753822,0.753469227753822,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,FIS | IG<=0.3 | B,0.3269586894586894,0.3269586894586894,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,FIS | IG<=0.3 | IG,0.3276164927237983,0.3276164927237983,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal libre | IG<=0.3 | P,0.7563308506468052,0.7563308506468052,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal libre | IG<=0.3 | B,0.3203703703703704,0.3203703703703704,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal libre | IG<=0.3 | IG,0.3290129354696457,0.3290129354696457,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal monotono | IG<=0.3 | P,0.754704037632301,0.754704037632301,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal monotono | IG<=0.3 | B,0.3245014245014245,0.3245014245014245,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal monotono | IG<=0.3 | IG,0.326326620608555,0.326326620608555,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,max (sistema actual) | IG<=0.3 | P,0.7295178361426892,0.7295178361426892,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,max (sistema actual) | IG<=0.3 | B,0.3518518518518518,0.3518518518518518,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,max (sistema actual) | IG<=0.3 | IG,0.3168455093341173,0.3168455093341173,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,media ponderada | IG<=0.3 | P,0.7095256762054096,0.7095256762054096,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,media ponderada | IG<=0.3 | B,0.3233618233618233,0.3233618233618233,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,media ponderada | IG<=0.3 | IG,0.2987652506247243,0.2987652506247243,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,supervisado (logistica) | IG<=0.3 | P,0.6852214817718542,0.6852214817718542,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,supervisado (logistica) | IG<=0.3 | B,0.3276353276353276,0.3276353276353276,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,supervisado (logistica) | IG<=0.3 | IG,0.2723063354402469,0.2723063354402469,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (hgb) | IG<=0.3 | P,0.7695021560172481,0.7695021560172481,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (hgb) | IG<=0.3 | B,0.3183760683760683,0.3183760683760683,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (hgb) | IG<=0.3 | IG,0.3351462590033808,0.3351462590033808,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (hgb) | IG<=0.3 | P,0.7350058800470404,0.7350058800470404,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (hgb) | IG<=0.3 | B,0.2998575498575498,0.2998575498575498,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (hgb) | IG<=0.3 | IG,0.2971483169190063,0.2971483169190063,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (poli) | IG<=0.3 | P,0.7620540964327714,0.7620540964327714,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (poli) | IG<=0.3 | B,0.3076923076923077,0.3076923076923077,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (poli) | IG<=0.3 | IG,0.3332353373511686,0.3332353373511686,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (poli) | IG<=0.3 | P,0.7326538612308898,0.7326538612308898,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (poli) | IG<=0.3 | B,0.297008547008547,0.297008547008547,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (poli) | IG<=0.3 | IG,0.2992797295310892,0.2992797295310892,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,FIS | IG<=0.4 | P,0.7542728341826733,0.7542728341826733,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,FIS | IG<=0.4 | B,0.3273860398860398,0.3273860398860398,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,FIS | IG<=0.4 | IG,0.3281787446714684,0.3281787446714684,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal libre | IG<=0.4 | P,0.7620148961191688,0.7620148961191688,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal libre | IG<=0.4 | B,0.3201566951566952,0.3201566951566952,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal libre | IG<=0.4 | IG,0.344076142878142,0.344076142878142,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal monotono | IG<=0.4 | P,0.754704037632301,0.754704037632301,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal monotono | IG<=0.4 | B,0.3245014245014245,0.3245014245014245,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,lineal monotono | IG<=0.4 | IG,0.326326620608555,0.326326620608555,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,max (sistema actual) | IG<=0.4 | P,0.7295178361426892,0.7295178361426892,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,max (sistema actual) | IG<=0.4 | B,0.3518518518518518,0.3518518518518518,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,max (sistema actual) | IG<=0.4 | IG,0.3168455093341173,0.3168455093341173,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,media ponderada | IG<=0.4 | P,0.7095256762054096,0.7095256762054096,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,media ponderada | IG<=0.4 | B,0.3233618233618233,0.3233618233618233,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,media ponderada | IG<=0.4 | IG,0.2987652506247243,0.2987652506247243,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,supervisado (logistica) | IG<=0.4 | P,0.6852214817718542,0.6852214817718542,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,supervisado (logistica) | IG<=0.4 | B,0.3276353276353276,0.3276353276353276,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,supervisado (logistica) | IG<=0.4 | IG,0.2723063354402469,0.2723063354402469,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (hgb) | IG<=0.4 | P,0.8318306546452372,0.8318306546452372,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (hgb) | IG<=0.4 | B,0.3461538461538461,0.3461538461538461,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (hgb) | IG<=0.4 | IG,0.4419373805673967,0.4419373805673967,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (hgb) | IG<=0.4 | P,0.7894943159545277,0.7894943159545277,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (hgb) | IG<=0.4 | B,0.2998575498575498,0.2998575498575498,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (hgb) | IG<=0.4 | IG,0.392253417609878,0.392253417609878,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (poli) | IG<=0.4 | P,0.8185025480203841,0.8185025480203841,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (poli) | IG<=0.4 | B,0.3283475783475783,0.3283475783475783,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,Bayes (poli) | IG<=0.4 | IG,0.4388505071292077,0.4388505071292077,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (poli) | IG<=0.4 | P,0.7914543316346531,0.7914543316346531,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (poli) | IG<=0.4 | B,0.2991452991452991,0.2991452991452991,0.0,0.0005,T0 central,OK
+N1a/N4 honesta,oraculo (poli) | IG<=0.4 | IG,0.3894605321181831,0.3894605321181831,0.0,0.0005,T0 central,OK
+N1b capacidad retrospectiva,Bayes (hgb) | beta .30 IG<=.40 | P,0.7894943159545277,0.7894943159545277,0.0,0.0005,T0 central,OK
+N1b capacidad retrospectiva,Bayes (poli) | beta .30 IG<=.40 | P,0.7918463347706781,0.7918463347706781,0.0,0.0005,T0 central,OK
+N1b capacidad retrospectiva,FIS | beta .30 IG<=.40 | P,0.7359858878871031,0.7359858878871031,0.0,0.0005,T0 central,OK
+N1b capacidad retrospectiva,lineal libre | beta .30 IG<=.40 | P,0.7562524500196002,0.7562524500196002,0.0,0.0005,T0 central,OK
+N1b capacidad retrospectiva,lineal monotono | beta .30 IG<=.40 | P,0.7463543708349667,0.7463543708349667,0.0,0.0005,T0 central,OK
+N1b capacidad retrospectiva,max (sistema actual) | beta .30 IG<=.40 | P,0.6726773814190513,0.6726773814190513,0.0,0.0005,T0 central,OK
+N1b capacidad retrospectiva,media ponderada | beta .30 IG<=.40 | P,0.671501372010976,0.671501372010976,0.0,0.0005,T0 central,OK
+N1b capacidad retrospectiva,supervisado (logistica) | beta .30 IG<=.40 | P,0.6471971775774206,0.6471971775774206,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.4 | P_med,0.8183416363161246,0.8183416363161246,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.4 | dif_FIS_med,-0.0716874574356759,-0.0716874574356759,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.4 | dif_lo,-0.1120939214561225,-0.1120939214561225,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.4 | dif_hi,-0.0348047863846434,-0.0348047863846434,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.4 | pr_B_incumple,0.87,0.87,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.4 | pr_E_incumple,0.915,0.915,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.4 | P_med,0.8093247563107255,0.8093247563107255,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.4 | dif_FIS_med,-0.0605523529912616,-0.0605523529912616,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.4 | dif_lo,-0.0938877518996312,-0.0938877518996312,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.4 | dif_hi,-0.0087911859892487,-0.0087911859892487,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.4 | pr_B_incumple,0.6475,0.6475,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.4 | pr_E_incumple,0.865,0.865,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.4 | P_med,0.7479641891305521,0.7479641891305521,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.4 | dif_FIS_med,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.4 | dif_lo,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.4 | dif_hi,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.4 | pr_B_incumple,0.7275,0.7275,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.4 | pr_E_incumple,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.4 | P_med,0.7645377123015789,0.7645377123015789,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.4 | dif_FIS_med,-0.0189649556042391,-0.0189649556042391,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.4 | dif_lo,-0.0432531251879168,-0.0432531251879168,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.4 | dif_hi,0.0019607368473903,0.0019607368473903,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.4 | pr_B_incumple,0.78,0.78,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.4 | pr_E_incumple,0.0175,0.0175,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.4 | P_med,0.7560387765628114,0.7560387765628114,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.4 | dif_FIS_med,-0.010349951326762,-0.010349951326762,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.4 | dif_lo,-0.0330562782823379,-0.0330562782823379,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.4 | dif_hi,0.0138802006693437,0.0138802006693437,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.4 | pr_B_incumple,0.7475,0.7475,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.4 | pr_E_incumple,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.4 | P_med,0.716315602652676,0.716315602652676,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.4 | dif_FIS_med,0.0325471312313417,0.0325471312313417,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.4 | dif_lo,-0.0130627736396202,-0.0130627736396202,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.4 | dif_hi,0.0798733941852603,0.0798733941852603,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.4 | pr_B_incumple,0.8775,0.8775,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.4 | pr_E_incumple,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.4 | P_med,0.7044562654330233,0.7044562654330233,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.4 | dif_FIS_med,0.0446633181956769,0.0446633181956769,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.4 | dif_lo,0.0131282838456032,0.0131282838456032,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.4 | dif_hi,0.089041572192875,0.089041572192875,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.4 | pr_B_incumple,0.8025,0.8025,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.4 | pr_E_incumple,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.4 | P_med,0.6817915175826537,0.6817915175826537,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.4 | dif_FIS_med,0.0635326950221308,0.0635326950221308,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.4 | dif_lo,0.0057699920031986,0.0057699920031986,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.4 | dif_hi,0.1272143388452944,0.1272143388452944,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.4 | pr_B_incumple,0.7975,0.7975,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.4 | pr_E_incumple,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.3 | P_med,0.7648095198048945,0.7648095198048945,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.3 | dif_FIS_med,-0.0182213786230233,-0.0182213786230233,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.3 | dif_lo,-0.0583743798249783,-0.0583743798249783,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.3 | dif_hi,0.0056849690745711,0.0056849690745711,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.3 | pr_B_incumple,0.65,0.65,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (hgb) | IG<=0.3 | pr_E_incumple,0.98,0.98,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.3 | P_med,0.7572255764707606,0.7572255764707606,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.3 | dif_FIS_med,-0.0115273361018055,-0.0115273361018055,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.3 | dif_lo,-0.053095326155252,-0.053095326155252,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.3 | dif_hi,0.0142289175018097,0.0142289175018097,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.3 | pr_B_incumple,0.5,0.5,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,Bayes (poli) | IG<=0.3 | pr_E_incumple,0.9675,0.9675,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.3 | P_med,0.7461183019330591,0.7461183019330591,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.3 | dif_FIS_med,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.3 | dif_lo,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.3 | dif_hi,0.0,0.0,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.3 | pr_B_incumple,0.725,0.725,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,FIS | IG<=0.3 | pr_E_incumple,0.86,0.86,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.3 | P_med,0.7563641995739661,0.7563641995739661,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.3 | dif_FIS_med,-0.0092480900683554,-0.0092480900683554,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.3 | dif_lo,-0.0336067040250214,-0.0336067040250214,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.3 | dif_hi,0.0042352227520027,0.0042352227520027,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.3 | pr_B_incumple,0.7325,0.7325,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal libre | IG<=0.3 | pr_E_incumple,0.955,0.955,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.3 | P_med,0.7524559222384438,0.7524559222384438,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.3 | dif_FIS_med,-0.0060050357937853,-0.0060050357937853,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.3 | dif_lo,-0.0276426614321351,-0.0276426614321351,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.3 | dif_hi,0.013318458331482,0.013318458331482,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.3 | pr_B_incumple,0.735,0.735,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,lineal monotono | IG<=0.3 | pr_E_incumple,0.905,0.905,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.3 | P_med,0.716315602652676,0.716315602652676,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.3 | dif_FIS_med,0.0307993043226204,0.0307993043226204,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.3 | dif_lo,-0.0104145445928032,-0.0104145445928032,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.3 | dif_hi,0.0779303245295501,0.0779303245295501,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.3 | pr_B_incumple,0.8775,0.8775,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,max (sistema actual) | IG<=0.3 | pr_E_incumple,0.53,0.53,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.3 | P_med,0.7044562654330233,0.7044562654330233,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.3 | dif_FIS_med,0.0430604996516963,0.0430604996516963,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.3 | dif_lo,0.0086515230937307,0.0086515230937307,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.3 | dif_hi,0.089041572192875,0.089041572192875,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.3 | pr_B_incumple,0.8025,0.8025,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,media ponderada | IG<=0.3 | pr_E_incumple,0.395,0.395,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.3 | P_med,0.6817915175826537,0.6817915175826537,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.3 | dif_FIS_med,0.0634488038427482,0.0634488038427482,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.3 | dif_lo,0.0007500089299291,0.0007500089299291,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.3 | dif_hi,0.1272143388452944,0.1272143388452944,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.3 | pr_B_incumple,0.7975,0.7975,0.0,0.0005,T0 central,OK
+N2 bootstrap anidado,supervisado (logistica) | IG<=0.3 | pr_E_incumple,0.1975,0.1975,0.0,0.0005,T0 central,OK
+N2c McNemar,lineal libre | danino | solo_FIS,63.0,63.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | danino | solo_otro,64.0,64.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | danino | p,1.0,1.0,0.0,1e-12,T0 central,OK
+N2c McNemar,lineal libre | danino | frac_p_lt_05,0.465,0.465,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | danino | frac_FIS_mas,0.335,0.335,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | NOE | solo_FIS,44.0,44.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | NOE | solo_otro,31.0,31.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | NOE | p,0.1654279417242566,0.1654279417242566,0.0,1e-12,T0 central,OK
+N2c McNemar,lineal libre | NOE | frac_p_lt_05,0.3825,0.3825,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | NOE | frac_FIS_mas,0.7175,0.7175,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | NO | solo_FIS,153.0,153.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | NO | solo_otro,158.0,158.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | NO | p,0.8206093886264664,0.8206093886264664,0.0,1e-12,T0 central,OK
+N2c McNemar,lineal libre | NO | frac_p_lt_05,0.7875,0.7875,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal libre | NO | frac_FIS_mas,0.3125,0.3125,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | danino | solo_FIS,71.0,71.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | danino | solo_otro,60.0,60.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | danino | p,0.3823543213561345,0.3823543213561345,0.0,1e-12,T0 central,OK
+N2c McNemar,lineal monotono | danino | frac_p_lt_05,0.35,0.35,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | danino | frac_FIS_mas,0.4625,0.4625,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | NOE | solo_FIS,57.0,57.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | NOE | solo_otro,31.0,31.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | NOE | p,0.0073434087237081,0.0073434087237081,0.0,1e-12,T0 central,OK
+N2c McNemar,lineal monotono | NOE | frac_p_lt_05,0.35,0.35,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | NOE | frac_FIS_mas,0.6025,0.6025,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | NO | solo_FIS,150.0,150.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | NO | solo_otro,169.0,169.0,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | NO | p,0.3135458871682189,0.3135458871682189,0.0,1e-12,T0 central,OK
+N2c McNemar,lineal monotono | NO | frac_p_lt_05,0.69,0.69,0.0,1e-09,T0 central,OK
+N2c McNemar,lineal monotono | NO | frac_FIS_mas,0.535,0.535,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | danino | solo_FIS,238.0,238.0,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | danino | solo_otro,55.0,55.0,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | danino | p,2.7171331492276927e-28,2.7171331492276927e-28,0.0,1e-12,T0 central,OK
+N2c McNemar,supervisado (logistica) | danino | frac_p_lt_05,1.0,1.0,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | danino | frac_FIS_mas,1.0,1.0,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | NOE | solo_FIS,54.0,54.0,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | NOE | solo_otro,41.0,41.0,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | NOE | p,0.2180536818704996,0.2180536818704996,0.0,1e-12,T0 central,OK
+N2c McNemar,supervisado (logistica) | NOE | frac_p_lt_05,0.15,0.15,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | NOE | frac_FIS_mas,0.4,0.4,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | NO | solo_FIS,666.0,666.0,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | NO | solo_otro,90.0,90.0,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | NO | p,1.9181821916243678e-109,1.9181821916243678e-109,0.0,1e-12,T0 central,OK
+N2c McNemar,supervisado (logistica) | NO | frac_p_lt_05,1.0,1.0,0.0,1e-09,T0 central,OK
+N2c McNemar,supervisado (logistica) | NO | frac_FIS_mas,1.0,1.0,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | danino | solo_FIS,172.0,172.0,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | danino | solo_otro,102.0,102.0,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | danino | p,2.793301805956752e-05,2.793301805956752e-05,0.0,1e-12,T0 central,OK
+N2c McNemar,max (sistema actual) | danino | frac_p_lt_05,0.85,0.85,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | danino | frac_FIS_mas,1.0,1.0,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | NOE | solo_FIS,71.0,71.0,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | NOE | solo_otro,92.0,92.0,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | NOE | p,0.1169544024635374,0.1169544024635374,0.0,1e-12,T0 central,OK
+N2c McNemar,max (sistema actual) | NOE | frac_p_lt_05,0.7,0.7,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | NOE | frac_FIS_mas,0.0,0.0,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | NO | solo_FIS,452.0,452.0,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | NO | solo_otro,335.0,335.0,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | NO | p,3.4420389140679775e-05,3.4420389140679775e-05,0.0,1e-12,T0 central,OK
+N2c McNemar,max (sistema actual) | NO | frac_p_lt_05,0.85,0.85,0.0,1e-09,T0 central,OK
+N2c McNemar,max (sistema actual) | NO | frac_FIS_mas,1.0,1.0,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | danino | solo_FIS,143.0,143.0,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | danino | solo_otro,22.0,22.0,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | danino | p,6.308974806221751e-23,6.308974806221751e-23,0.0,1e-12,T0 central,OK
+N2c McNemar,media ponderada | danino | frac_p_lt_05,1.0,1.0,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | danino | frac_FIS_mas,1.0,1.0,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | NOE | solo_FIS,43.0,43.0,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | NOE | solo_otro,24.0,24.0,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | NOE | p,0.0271199924031263,0.0271199924031263,0.0,1e-12,T0 central,OK
+N2c McNemar,media ponderada | NOE | frac_p_lt_05,0.35,0.35,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | NOE | frac_FIS_mas,0.7,0.7,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | NO | solo_FIS,330.0,330.0,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | NO | solo_otro,58.0,58.0,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | NO | p,2.6101535321640153e-47,2.6101535321640153e-47,0.0,1e-12,T0 central,OK
+N2c McNemar,media ponderada | NO | frac_p_lt_05,1.0,1.0,0.0,1e-09,T0 central,OK
+N2c McNemar,media ponderada | NO | frac_FIS_mas,1.0,1.0,0.0,1e-09,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.1 | U_d3,0.5341042728341827,0.5341042728341827,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.1 | U_sin,0.402391219129753,0.402391219129753,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.1 | ganancia,0.1317130537044296,0.1317130537044296,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.1 | E_d3,0.0960973100102895,0.0960973100102895,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.1 | E_sin,0.0463398500661472,0.0463398500661472,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.1 | B_d3,0.2984330484330484,0.2984330484330484,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.1 | B_sin,0.2984330484330484,0.2984330484330484,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.1 | f_d3,0.0651183301484639,0.0651183301484639,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.25 | U_d3,0.4502156017248138,0.4502156017248138,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.25 | U_sin,0.3890631125049,0.3890631125049,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.25 | ganancia,0.0611524892199137,0.0611524892199137,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.25 | E_d3,0.0999559018080258,0.0999559018080258,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.25 | E_sin,0.0971997648096428,0.0971997648096428,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.25 | B_d3,0.254985754985755,0.254985754985755,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.25 | B_sin,0.2784900284900284,0.2784900284900284,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.25 | f_d3,0.0521093635160958,0.0521093635160958,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.4 | U_d3,0.3974911799294394,0.3974911799294394,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.4 | U_sin,0.3343786750294002,0.3343786750294002,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.4 | ganancia,0.0631125049000392,0.0631125049000392,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.4 | E_d3,0.0995149198882845,0.0995149198882845,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.4 | E_sin,0.0997207114508305,0.0997207114508305,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.4 | B_d3,0.1196581196581196,0.1196581196581196,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.4 | B_sin,0.2756410256410256,0.2756410256410256,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.5 rho2 0.4 | f_d3,0.0732029986770542,0.0732029986770542,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.1 | U_d3,0.6608192865542925,0.6608192865542925,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.1 | U_sin,0.6024108192865543,0.6024108192865543,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.1 | ganancia,0.0584084672677381,0.0584084672677381,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.1 | E_d3,0.0890195501984418,0.0890195501984418,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.1 | E_sin,0.0440393943848302,0.0440393943848302,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.1 | B_d3,0.2998575498575498,0.2998575498575498,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.1 | B_sin,0.2998575498575498,0.2998575498575498,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.1 | f_d3,0.0499779509040129,0.0499779509040129,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.25 | U_d3,0.5905527244217954,0.5905527244217954,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.25 | U_sin,0.5841826734613876,0.5841826734613876,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.25 | ganancia,0.0063700509604077,0.0063700509604077,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.25 | E_d3,0.0980082316625018,0.0980082316625018,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.25 | E_sin,0.0915588710862854,0.0915588710862854,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.25 | B_d3,0.2720797720797721,0.2720797720797721,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.25 | B_sin,0.2977207977207977,0.2977207977207977,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.25 | f_d3,0.0254299573717477,0.0254299573717477,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.4 | U_d3,0.4979419835358682,0.4979419835358682,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.4 | U_sin,0.5012740101920815,0.5012740101920815,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.4 | ganancia,-0.0033320266562132,-0.0033320266562132,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.4 | E_d3,0.0998677054240776,0.0998677054240776,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.4 | E_sin,0.0997501102454799,0.0997501102454799,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.4 | B_d3,0.2663817663817663,0.2663817663817663,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.4 | B_sin,0.2784900284900284,0.2784900284900284,0.0,0.0005,T0 central,OK
+N3-verif,gamma 0.75 rho2 0.4 | f_d3,0.0048508011171541,0.0048508011171541,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.1 | U_d3,0.8028224225793806,0.8028224225793806,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.1 | U_sin,0.8028224225793806,0.8028224225793806,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.1 | ganancia,0.0,0.0,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.1 | E_d3,0.0453255916507423,0.0453255916507423,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.1 | E_sin,0.0453255916507423,0.0453255916507423,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.1 | B_d3,0.2977207977207977,0.2977207977207977,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.1 | B_sin,0.2977207977207977,0.2977207977207977,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.1 | f_d3,0.0,0.0,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.25 | U_d3,0.782046256370051,0.782046256370051,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.25 | U_sin,0.782046256370051,0.782046256370051,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.25 | ganancia,0.0,0.0,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.25 | E_d3,0.0937270321916801,0.0937270321916801,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.25 | E_sin,0.0937270321916801,0.0937270321916801,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.25 | B_d3,0.2998575498575498,0.2998575498575498,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.25 | B_sin,0.2998575498575498,0.2998575498575498,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.25 | f_d3,0.0,0.0,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.4 | U_d3,0.6683653469227754,0.6683653469227754,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.4 | U_sin,0.6683653469227754,0.6683653469227754,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.4 | ganancia,0.0,0.0,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.4 | E_d3,0.099897104218727,0.099897104218727,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.4 | E_sin,0.099897104218727,0.099897104218727,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.4 | B_d3,0.2642450142450142,0.2642450142450142,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.4 | B_sin,0.2642450142450142,0.2642450142450142,0.0,0.0005,T0 central,OK
+N3-verif,gamma 1.0 rho2 0.4 | f_d3,0.0,0.0,0.0,0.0005,T0 central,OK
+secundario N5,aleatorio | P40 (media),0.6031360250882007,0.6031360250882007,0.0,0.0005,T0 secundario,OK
+secundario N5,aleatorio | cap40 (media),0.608467267738142,0.608467267738142,0.0,0.0005,T0 secundario,OK
+secundario N5,consecuentes permutados | P40 (media),0.571579772638181,0.571579772638181,0.0,0.0005,T0 secundario,OK
+secundario N5,consecuentes permutados | cap40 (media),0.5889651117208937,0.5889651117208937,0.0,0.0005,T0 secundario,OK
+secundario N5,experto (v2) | P40 (media),0.7507252058016464,0.7507252058016464,0.0,0.0005,T0 secundario,OK
+secundario N5,experto (v2) | cap40 (media),0.7360250882007057,0.7360250882007057,0.0,0.0005,T0 secundario,OK
+secundario N9,V01 | P40 (media),0.7634653077224618,0.7634653077224618,0.0,0.0005,T0 secundario,OK
+secundario N9,V01 | cap40 (media),0.7359466875735006,0.7359466875735006,0.0,0.0005,T0 secundario,OK
+secundario N9,V02 | P40 (media),0.7607996863974912,0.7607996863974912,0.0,0.0005,T0 secundario,OK
+secundario N9,V02 | cap40 (media),0.7524892199137593,0.7524892199137593,0.0,0.0005,T0 secundario,OK
+secundario N9,V03 | P40 (media),0.7395531164249314,0.7395531164249314,0.0,0.0005,T0 secundario,OK
+secundario N9,V03 | cap40 (media),0.7279498235985888,0.7279498235985888,0.0,0.0005,T0 secundario,OK
+secundario N9,V04 | P40 (media),0.7546060368482947,0.7546060368482947,0.0,0.0005,T0 secundario,OK
+secundario N9,V04 | cap40 (media),0.7397883183065465,0.7397883183065465,0.0,0.0005,T0 secundario,OK
+secundario N9,V05 | P40 (media),0.746609172873383,0.746609172873383,0.0,0.0005,T0 secundario,OK
+secundario N9,V05 | cap40 (media),0.7339866718933752,0.7339866718933752,0.0,0.0005,T0 secundario,OK
+secundario N9,V06 | P40 (media),0.75562524500196,0.75562524500196,0.0,0.0005,T0 secundario,OK
+secundario N9,V06 | cap40 (media),0.7367306938455508,0.7367306938455508,0.0,0.0005,T0 secundario,OK
+secundario N9,V07 | P40 (media),0.7546060368482947,0.7546060368482947,0.0,0.0005,T0 secundario,OK
+secundario N9,V07 | cap40 (media),0.7425323402587221,0.7425323402587221,0.0,0.0005,T0 secundario,OK
+secundario N9,V08 | P40 (media),0.7329674637397099,0.7329674637397099,0.0,0.0005,T0 secundario,OK
+secundario N9,V08 | cap40 (media),0.7300666405331243,0.7300666405331243,0.0,0.0005,T0 secundario,OK
+secundario N9,V09 | P40 (media),0.7579772638181106,0.7579772638181106,0.0,0.0005,T0 secundario,OK
+secundario N9,V09 | cap40 (media),0.7496667973343787,0.7496667973343787,0.0,0.0005,T0 secundario,OK
+secundario N9,V10 | P40 (media),0.7611132889063112,0.7611132889063112,0.0,0.0005,T0 secundario,OK
+secundario N9,V10 | cap40 (media),0.7424539396315171,0.7424539396315171,0.0,0.0005,T0 secundario,OK
+secundario N7,FIS vs FIS | Jaccard,0.916800513367313,0.916800513367313,0.0,0.0005,T0 secundario,OK
+secundario N7,FIS vs lineal libre | Jaccard,0.8485704386343426,0.8485704386343426,0.0,0.0005,T0 secundario,OK
+secundario N7,FIS vs lineal monotono | Jaccard,0.8902200603771633,0.8902200603771633,0.0,0.0005,T0 secundario,OK
+secundario N7,FIS vs supervisado (logistica) | Jaccard,0.7453714363853317,0.7453714363853317,0.0,0.0005,T0 secundario,OK
+secundario N7,FIS vs max (sistema actual) | Jaccard,0.7540711513517804,0.7540711513517804,0.0,0.0005,T0 secundario,OK
+secundario N7,FIS vs media ponderada | Jaccard,0.8465471042696029,0.8465471042696029,0.0,0.0005,T0 secundario,OK
+secundario N7,FIS vs Bayes (hgb) | Jaccard,0.6633732601700669,0.6633732601700669,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal libre vs lineal libre | Jaccard,0.850765044971743,0.850765044971743,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal libre vs lineal monotono | Jaccard,0.8860617299453171,0.8860617299453171,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal libre vs supervisado (logistica) | Jaccard,0.7199749112098913,0.7199749112098913,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal libre vs max (sistema actual) | Jaccard,0.7434247071194033,0.7434247071194033,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal libre vs media ponderada | Jaccard,0.8173388975313378,0.8173388975313378,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal libre vs Bayes (hgb) | Jaccard,0.6973115548539377,0.6973115548539377,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal monotono vs lineal monotono | Jaccard,0.9389874580582196,0.9389874580582196,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal monotono vs supervisado (logistica) | Jaccard,0.7815128982315757,0.7815128982315757,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal monotono vs max (sistema actual) | Jaccard,0.7707916382807853,0.7707916382807853,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal monotono vs media ponderada | Jaccard,0.8815622087467829,0.8815622087467829,0.0,0.0005,T0 secundario,OK
+secundario N7,lineal monotono vs Bayes (hgb) | Jaccard,0.6683118268821737,0.6683118268821737,0.0,0.0005,T0 secundario,OK
+secundario N7,supervisado (logistica) vs supervisado (logistica) | Jaccard,1.0,1.0,0.0,0.0005,T0 secundario,OK
+secundario N7,supervisado (logistica) vs max (sistema actual) | Jaccard,0.6689569019362899,0.6689569019362899,0.0,0.0005,T0 secundario,OK
+secundario N7,supervisado (logistica) vs media ponderada | Jaccard,0.7969472710453284,0.7969472710453284,0.0,0.0005,T0 secundario,OK
+secundario N7,supervisado (logistica) vs Bayes (hgb) | Jaccard,0.5330493768733239,0.5330493768733239,0.0,0.0005,T0 secundario,OK
+secundario N7,max (sistema actual) vs max (sistema actual) | Jaccard,1.0,1.0,0.0,0.0005,T0 secundario,OK
+secundario N7,max (sistema actual) vs media ponderada | Jaccard,0.748643006263048,0.748643006263048,0.0,0.0005,T0 secundario,OK
+secundario N7,max (sistema actual) vs Bayes (hgb) | Jaccard,0.6276209995270376,0.6276209995270376,0.0,0.0005,T0 secundario,OK
+secundario N7,media ponderada vs media ponderada | Jaccard,1.0,1.0,0.0,0.0005,T0 secundario,OK
+secundario N7,media ponderada vs Bayes (hgb) | Jaccard,0.5991748651221834,0.5991748651221834,0.0,0.0005,T0 secundario,OK
+secundario N7,Bayes (hgb) vs Bayes (hgb) | Jaccard,1.0,1.0,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube FIS | P,0.7666995722277065,0.7666995722277065,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube FIS | IG,0.3390668248319493,0.3390668248319493,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube FIS | B,0.2971395213076474,0.2971395213076474,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube lineal libre | P,0.782329713721619,0.782329713721619,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube lineal libre | IG,0.397752734941347,0.397752734941347,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube lineal libre | B,0.2915936952714535,0.2915936952714535,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube logistica | P,0.6767028627838104,0.6767028627838104,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube logistica | IG,0.2698695136417556,0.2698695136417556,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube logistica | B,0.2942206654991243,0.2942206654991243,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube Bayes (hgb) | P,0.8282329713721619,0.8282329713721619,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube Bayes (hgb) | IG,0.4343614076710162,0.4343614076710162,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->youtube Bayes (hgb) | B,0.3274956217162872,0.3274956217162872,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram FIS | P,0.5625,0.5625,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram FIS | IG,0.1666666666666666,0.1666666666666666,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram FIS | B,0.1468048359240069,0.1468048359240069,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram lineal libre | P,0.6067708333333334,0.6067708333333334,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram lineal libre | IG,0.2294057638357561,0.2294057638357561,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram lineal libre | B,0.2003454231433506,0.2003454231433506,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram logistica | P,0.4505208333333333,0.4505208333333333,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram logistica | IG,0.117061973986228,0.117061973986228,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram logistica | B,0.1243523316062176,0.1243523316062176,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram Bayes (hgb) | P,0.6770833333333334,0.6770833333333334,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram Bayes (hgb) | IG,0.2547819433817903,0.2547819433817903,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->instagram Bayes (hgb) | B,0.2538860103626943,0.2538860103626943,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter FIS | P,0.6288416075650118,0.6288416075650118,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter FIS | IG,0.3207762557077625,0.3207762557077625,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter FIS | B,0.3285024154589371,0.3285024154589371,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter lineal libre | P,0.6973995271867612,0.6973995271867612,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter lineal libre | IG,0.4033485540334855,0.4033485540334855,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter lineal libre | B,0.2898550724637681,0.2898550724637681,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter logistica | P,0.4893617021276595,0.4893617021276595,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter logistica | IG,0.20662100456621,0.20662100456621,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter logistica | B,0.2753623188405797,0.2753623188405797,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter Bayes (hgb) | P,0.7588652482269503,0.7588652482269503,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter Bayes (hgb) | IG,0.4315068493150685,0.4315068493150685,0.0,0.0005,T0 secundario,OK
+secundario N8,youtube->twitter Bayes (hgb) | B,0.3623188405797101,0.3623188405797101,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube FIS | P,0.8542283645936163,0.8542283645936163,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube FIS | IG,0.4435547647291419,0.4435547647291419,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube FIS | B,0.4387040280210157,0.4387040280210157,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube lineal libre | P,0.8864758144126358,0.8864758144126358,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube lineal libre | IG,0.476901278502702,0.476901278502702,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube lineal libre | B,0.4684763572679509,0.4684763572679509,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube logistica | P,0.8390918065153011,0.8390918065153011,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube logistica | IG,0.4117240015816528,0.4117240015816528,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube logistica | B,0.489492119089317,0.489492119089317,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube Bayes (hgb) | P,0.9407699901283316,0.9407699901283316,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube Bayes (hgb) | IG,0.6257413997627521,0.6257413997627521,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->youtube Bayes (hgb) | B,0.6733800350262698,0.6733800350262698,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram FIS | P,0.6979166666666666,0.6979166666666666,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram FIS | IG,0.2368018362662586,0.2368018362662586,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram FIS | B,0.2746113989637306,0.2746113989637306,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram lineal libre | P,0.75,0.75,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram lineal libre | IG,0.274292272379495,0.274292272379495,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram lineal libre | B,0.3471502590673574,0.3471502590673574,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram logistica | P,0.6822916666666666,0.6822916666666666,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram logistica | IG,0.1996939556235654,0.1996939556235654,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram logistica | B,0.3005181347150259,0.3005181347150259,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram Bayes (hgb) | P,0.8958333333333334,0.8958333333333334,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram Bayes (hgb) | IG,0.4326702371843917,0.4326702371843917,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->instagram Bayes (hgb) | B,0.6113989637305699,0.6113989637305699,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter FIS | P,0.7730496453900709,0.7730496453900709,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter FIS | IG,0.4459665144596652,0.4459665144596652,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter FIS | B,0.4106280193236715,0.4106280193236715,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter lineal libre | P,0.7943262411347517,0.7943262411347517,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter lineal libre | IG,0.4733637747336376,0.4733637747336376,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter lineal libre | B,0.4685990338164251,0.4685990338164251,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter logistica | P,0.7304964539007093,0.7304964539007093,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter logistica | IG,0.3812785388127854,0.3812785388127854,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter logistica | B,0.5507246376811594,0.5507246376811594,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter Bayes (hgb) | P,0.8865248226950354,0.8865248226950354,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter Bayes (hgb) | IG,0.6621004566210046,0.6621004566210046,0.0,0.0005,T0 secundario,OK
+secundario N8,instagram->twitter Bayes (hgb) | B,0.7536231884057971,0.7536231884057971,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube FIS | P,0.7438302073050345,0.7438302073050345,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube FIS | IG,0.3340912086463687,0.3340912086463687,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube FIS | B,0.3161120840630473,0.3161120840630473,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube lineal libre | P,0.7882527147087858,0.7882527147087858,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube lineal libre | IG,0.3802886516409648,0.3802886516409648,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube lineal libre | B,0.3085230589608873,0.3085230589608873,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube logistica | P,0.6786771964461994,0.6786771964461994,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube logistica | IG,0.2724396994859628,0.2724396994859628,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube logistica | B,0.3213660245183888,0.3213660245183888,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube Bayes (hgb) | P,0.7956564659427443,0.7956564659427443,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube Bayes (hgb) | IG,0.4447410043495453,0.4447410043495453,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->youtube Bayes (hgb) | B,0.5017513134851138,0.5017513134851138,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram FIS | P,0.5321180555555555,0.5321180555555555,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram FIS | IG,0.1526396327467482,0.1526396327467482,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram FIS | B,0.1381692573402418,0.1381692573402418,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram lineal libre | P,0.5772569444444445,0.5772569444444445,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram lineal libre | IG,0.1894924764090793,0.1894924764090793,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram lineal libre | B,0.1675302245250431,0.1675302245250431,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram logistica | P,0.4609375,0.4609375,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram logistica | IG,0.1185921958684009,0.1185921958684009,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram logistica | B,0.1347150259067357,0.1347150259067357,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram Bayes (hgb) | P,0.6770833333333334,0.6770833333333334,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram Bayes (hgb) | IG,0.2857689364957919,0.2857689364957919,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->instagram Bayes (hgb) | B,0.4455958549222797,0.4455958549222797,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter FIS | P,0.6406619385342789,0.6406619385342789,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter FIS | IG,0.3184931506849315,0.3184931506849315,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter FIS | B,0.3285024154589371,0.3285024154589371,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter lineal libre | P,0.6973995271867612,0.6973995271867612,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter lineal libre | IG,0.3797564687975647,0.3797564687975647,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter lineal libre | B,0.3285024154589371,0.3285024154589371,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter logistica | P,0.5035460992907801,0.5035460992907801,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter logistica | IG,0.2089041095890411,0.2089041095890411,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter logistica | B,0.2753623188405797,0.2753623188405797,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter Bayes (hgb) | P,0.7446808510638298,0.7446808510638298,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter Bayes (hgb) | IG,0.4246575342465753,0.4246575342465753,0.0,0.0005,T0 secundario,OK
+secundario N8,twitter->twitter Bayes (hgb) | B,0.6376811594202898,0.6376811594202898,0.0,0.0005,T0 secundario,OK

@@ -21,19 +21,25 @@ experimental protocol described in the manuscript.
 
 ## Repository contents
 
-- `01_preregistration/` ? preregistration material.
-- `datos/` ? cached signal matrix and supporting data resources.
-- `salidas/01_preregistered/` ? preregistered comparison.
-- `salidas/02_frontier/` ? disclosure-budget frontier.
-- `salidas/03_ablation/` ? signal-zeroing ablation.
-- `salidas/04_sensitivity/` ? sensitivity analysis.
-- `salidas/05_cross_platform/` ? cross-platform robustness analysis.
-- `salidas/06_objective_alignment/` ? post-hoc objective-aligned linear-policy analysis.
-- `salidas/07_policy_structure/` ? policy-level distributions and structural inspection.
+- `01_preregistration/` — preregistration material.
+- `datos/` — cached signal matrix and supporting data resources.
+- `salidas/01_preregistered/` — preregistered comparison.
+- `salidas/02_frontier/` — disclosure-budget frontier.
+- `salidas/03_ablation/` — signal-zeroing ablation.
+- `salidas/04_sensitivity/` — sensitivity analysis.
+- `salidas/05_cross_platform/` — cross-platform robustness analysis.
+- `salidas/06_objective_alignment/` — post-hoc objective-aligned linear-policy analysis.
+- `salidas/07_policy_structure/` — policy-level distributions and structural inspection.
+- `revision/` — exploratory, post hoc revision analyses added in v1.1.0, with their
+  results, pinned environment, regeneration script and integrity manifest
+  (see `revision/README.md`).
+- `CHANGELOG.md` — differences between versions.
 
 ## Environment
 
-The experiments were independently checked using Python 3.11.
+The v1.0.0 experiments were independently checked using Python 3.11.
+Byte-level reproduction of the v1.1.0 revision analyses uses Python 3.13.18 and
+the pinned versions in `revision/requirements-lock.txt` (see `revision/README.md`).
 
 Create a virtual environment:
 
@@ -76,6 +82,22 @@ The objective-aligned linear analysis is post hoc. It is included to clarify
 the interpretation of comparisons between aggregation families under different
 optimization procedures.
 
+## Revision analyses (v1.1.0)
+
+`revision/` contains exploratory analyses carried out after the preregistered
+comparison: comparable frontiers under the same optimizer and budget, nested
+bootstrap uncertainty, paired comparisons, graded-utility sensitivity, an
+empirical Bayes reference, rule-structure tests, decision overlap and
+cross-platform transfer. They reuse the test partition and are therefore
+exploratory; some are retrospective (selection on test) and are labelled as such.
+Superseded results are kept separately under `revision/results/historical/`.
+The preregistered comparison in `salidas/01_preregistered/` remains the only
+confirmatory result; all v1.0.0 code, data and outputs are unchanged.
+
+Regeneration and comparison with the stored results:
+
+    bash revision/regenerate.sh <empty_work_dir>
+
 ## Data provenance
 
 The evaluation uses OffendES, an external research resource. The cached signal
@@ -112,3 +134,4 @@ This work was supported by the CRISIS project (PID2025-172325OB-C33), funded by 
 Citation metadata are provided in `CITATION.cff`.
 
 Persistent archive DOI: https://doi.org/10.5281/zenodo.23159753
+(the archived release is v1.0.0; v1.1.0 has not been archived yet).

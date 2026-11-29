@@ -66,6 +66,17 @@ SafeNotifAI application. It contains the experimental code, cached
 representation, and analysis artifacts required to inspect and reproduce the
 graded-disclosure experiments described in the accompanying manuscript.
 
+## Revision analyses (v1.1.0)
+
+The analyses under `revision/` use no new external data. They use the same
+cached signal matrix (`datos/senales_offendes.csv`, unchanged) and the same
+OffendES label and split files as v1.0.0. `revision/regenerate.sh` obtains those
+files locally from the original repository, pinned at commit
+`3a15cde85f5aeb920da36737daa79982a6e8b88d`, into the excluded directory
+`datos/offendes/` of a temporary copy; they are not redistributed.
+The revision outputs contain only aggregate metrics (no message text and no
+message identifiers).
+
 ## Reproducibility boundary
 
 The reproducibility target of this repository is the experimental evidence

@@ -1,0 +1,24 @@
+== Inicio 2026-11-29T00:13:54Z | Python 3.13.18 | ZIP /home/claude/work/analisis/safenotifai_analisis_revision_codigo_v3.zip (0c7ef94e13e89eeaab443e00446b1f21eb97e79f278cef32fb00b55e10750774)
+repo  8ec7919a7856e5f96314ecb4e67bf490465e8d55
+corpus 3a15cde85f5aeb920da36737daa79982a6e8b88d
+== decisivo_repro  00:14:07
+   ok (41 s)
+== an_N1_fronteras  00:14:48
+   ok (114 s)
+== an_N2_capacidad_bootstrap  00:16:42
+   ok (126 s)
+== an_N2b_bootstrap  00:18:48
+   ok (320 s)
+== an_N2c_mcnemar_corregido  00:24:08
+   ok (2 s)
+== an_N3_N8  00:24:10
+   ok (113 s)
+== an_N3_verif  00:26:03
+   ok (47 s)
+== an_N5_reglas  00:26:50
+   ok (531 s)
+== an_A1_expletivo  00:35:41
+   ok (37 s)
+== an_figuras  00:36:18
+   ok (2 s)
+== Fin 2026-11-29T00:36:20Z

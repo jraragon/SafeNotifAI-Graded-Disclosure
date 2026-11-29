@@ -1,0 +1,29 @@
+a,b,jaccard_todos,jaccard_daninos
+FIS,FIS,0.916800513367313,
+FIS,lineal libre,0.8485704386343426,0.9215132459520905
+FIS,lineal monotono,0.8902200603771633,0.941969506088798
+FIS,supervisado (logistica),0.7453714363853317,0.8536523651068485
+FIS,max (sistema actual),0.7540711513517804,0.8713886964598766
+FIS,media ponderada,0.8465471042696029,0.9073542186331682
+FIS,Bayes (hgb),0.6633732601700669,0.8498531437152257
+lineal libre,lineal libre,0.850765044971743,
+lineal libre,lineal monotono,0.8860617299453171,0.9452862734916687
+lineal libre,supervisado (logistica),0.7199749112098913,0.8411600452092485
+lineal libre,max (sistema actual),0.7434247071194033,0.8675131441028483
+lineal libre,media ponderada,0.8173388975313378,0.8868136560576637
+lineal libre,Bayes (hgb),0.6973115548539377,0.8675239060138148
+lineal monotono,lineal monotono,0.9389874580582195,
+lineal monotono,supervisado (logistica),0.7815128982315757,0.8716017610082567
+lineal monotono,max (sistema actual),0.7707916382807853,0.8819232100826723
+lineal monotono,media ponderada,0.8815622087467829,0.9166555351914422
+lineal monotono,Bayes (hgb),0.6683118268821737,0.8598523626930508
+supervisado (logistica),supervisado (logistica),1.0,
+supervisado (logistica),max (sistema actual),0.6689569019362899,0.8045
+supervisado (logistica),media ponderada,0.7969472710453284,0.8540906722251173
+supervisado (logistica),Bayes (hgb),0.5330493768733239,0.7622950819672131
+max (sistema actual),max (sistema actual),1.0,
+max (sistema actual),media ponderada,0.748643006263048,0.8484390735146022
+max (sistema actual),Bayes (hgb),0.6276209995270376,0.8203839122486288
+media ponderada,media ponderada,1.0,
+media ponderada,Bayes (hgb),0.5991748651221834,0.7970749542961609
+Bayes (hgb),Bayes (hgb),1.0,

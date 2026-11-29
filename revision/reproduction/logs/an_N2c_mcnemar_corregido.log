@@ -1,0 +1,19 @@
+                     vs    sub  sem_FIS  sem_otro  solo_FIS  solo_otro             p  n_pares  dif_mediana  frac_p_lt_05  frac_FIS_mas
+           lineal libre danino      118       106        63         64  1.000000e+00      400        -11.0        0.4650        0.3350
+           lineal libre    NOE      118       106        44         31  1.654279e-01      400         10.0        0.3825        0.7175
+           lineal libre     NO      118       106       153        158  8.206094e-01      400        -65.0        0.7875        0.3125
+        lineal monotono danino      118       114        71         60  3.823543e-01      400         -1.0        0.3500        0.4625
+        lineal monotono    NOE      118       114        57         31  7.343409e-03      400          5.0        0.3500        0.6025
+        lineal monotono     NO      118       114       150        169  3.135459e-01      400          7.5        0.6900        0.5350
+supervisado (logistica) danino      118         0       238         55  2.717133e-28       20        183.0        1.0000        1.0000
+supervisado (logistica)    NOE      118         0        54         41  2.180537e-01       20         -0.5        0.1500        0.4000
+supervisado (logistica)     NO      118         0       666         90 1.918182e-109       20        573.5        1.0000        1.0000
+   max (sistema actual) danino      118         0       172        102  2.793302e-05       20         70.0        0.8500        1.0000
+   max (sistema actual)    NOE      118         0        71         92  1.169544e-01       20        -34.5        0.7000        0.0000
+   max (sistema actual)     NO      118         0       452        335  3.442039e-05       20        114.5        0.8500        1.0000
+        media ponderada danino      118         0       143         22  6.308975e-23       20        121.0        1.0000        1.0000
+        media ponderada    NOE      118         0        43         24  2.711999e-02       20          5.5        0.3500        0.7000
+        media ponderada     NO      118         0       330         58  2.610154e-47       20        269.5        1.0000        1.0000
+FIS semillas con B_test>0.30: 20 / 20 | con E_test>0.10: 0
+lineal libre semillas con B_test>0.30: 20 / 20 | con E_test>0.10: 3
+lineal monotono semillas con B_test>0.30: 20 / 20 | con E_test>0.10: 0

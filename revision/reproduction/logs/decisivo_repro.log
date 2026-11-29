@@ -1,0 +1,18 @@
+  semilla 11: exposicion=0.081, proteccion=0.749, exposicion_mensajes=0.322, sobreexp_noe=0.318, llamadas=0.346
+  semilla 23: exposicion=0.082, proteccion=0.737, exposicion_mensajes=0.327, sobreexp_noe=0.321, llamadas=0.534
+  semilla 37: exposicion=0.080, proteccion=0.740, exposicion_mensajes=0.320, sobreexp_noe=0.315, llamadas=0.432
+  semilla 41: exposicion=0.085, proteccion=0.764, exposicion_mensajes=0.338, sobreexp_noe=0.323, llamadas=0.347
+  semilla 53: exposicion=0.084, proteccion=0.750, exposicion_mensajes=0.334, sobreexp_noe=0.319, llamadas=0.539
+
+== PRUEBA (una sola ejecución) ==
+                   metodo  factible  exposicion  proteccion  exposicion_mensajes  sobreexp_noe  llamadas
+     max (sistema actual)      True       0.121       0.730                0.317         0.352     0.261
+          media ponderada      True       0.114       0.707                0.298         0.323     0.245
+  supervisado (logistica)      True       0.114       0.685                0.273         0.328     0.212
+FIS (media de 5 semillas)      True       0.082       0.748                0.328         0.319     0.440
+
+desviación típica del FIS entre semillas: {'exposicion': 0.002, 'proteccion': 0.009, 'exposicion_mensajes': 0.007, 'sobreexp_noe': 0.003, 'llamadas': 0.085}
+IC 95 % bootstrap de la logística: {'proteccion': (0.667, 0.703), 'sobreexp_noe': (0.304, 0.352)}
+
+DECISIÓN: plan A: seguimos con el motor difuso como aportación
+  proteccion FIS 0.748 vs logistica 0.685; sobreexp. NOE FIS 0.319 vs logistica 0.328; no inferioridad=True, superioridad=True

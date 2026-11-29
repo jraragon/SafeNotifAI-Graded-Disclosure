@@ -1,0 +1,22 @@
+vs,subconjunto,solo_FIS,solo_otro,p_mcnemar
+lineal libre,danino,68,80,0.3659440738175885
+lineal libre,NOE,67,25,1.3815919196387053e-05
+lineal libre,NO,111,328,5.914550684346693e-26
+lineal monotono,danino,64,65,1.0
+lineal monotono,NOE,44,27,0.05681467793283902
+lineal monotono,NO,154,149,0.818298602018821
+supervisado (logistica),danino,238,55,2.717133149227693e-28
+supervisado (logistica),NOE,54,41,0.21805368187049967
+supervisado (logistica),NO,666,90,1.9181821916243673e-109
+max (sistema actual),danino,172,102,2.793301805956752e-05
+max (sistema actual),NOE,71,92,0.11695440246353744
+max (sistema actual),NO,452,335,3.4420389140679775e-05
+media ponderada,danino,143,22,6.30897480622175e-23
+media ponderada,NOE,43,24,0.027119992403126333
+media ponderada,NO,330,58,2.6101535321640153e-47
+Bayes (hgb),danino,79,270,1.4545046809833063e-25
+Bayes (hgb),NOE,104,117,0.4196092533298278
+Bayes (hgb),NO,149,1481,4.698970720946561e-276
+Bayes (poli),danino,97,254,2.4025134823009574e-17
+Bayes (poli),NOE,109,97,0.4435119634598579
+Bayes (poli),NO,168,1517,1.0989568417128652e-271
