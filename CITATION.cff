@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this software or reproducibility package, please cite the associated article."
 title: "SafeNotifAI Graded Disclosure: Reproducibility Package"
 type: software
-version: "1.0.0"
-date-released: 2026-10-05
-doi: "10.5281/zenodo.23159754"
+version: "1.1.0"
+date-released: 2026-12-01
+doi: "10.5281/zenodo.23159753"
 
 authors:
   - family-names: "Alonso Aucejo"
@@ -30,7 +30,8 @@ license: "GPL-3.0-only"
 
 preferred-citation:
   type: article
-  title: "Graded Disclosure for Privacy-Aware Parental Supervision: A Decision Framework with an Interpretable Fuzzy Policy"
+  title: "Characterising constrained information disclosure policies for automated content monitoring"
+  status: in-preparation
   authors:
     - family-names: "Alonso Aucejo"
       given-names: "Fernando"

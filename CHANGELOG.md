@@ -1,9 +1,9 @@
 # Changelog
 
-## [1.1.0] — unreleased (candidate)
+## [1.1.0] — 2026-12-01
 
-Adds exploratory revision analyses. **No v1.0.0 file is modified** except the two
-documentation files listed below; code, preregistration, cached data and the
+Adds exploratory revision analyses. **No v1.0.0 file is modified** except the three
+documentation and citation files listed below; code, preregistration, cached data and the
 outputs under `salidas/` are byte-identical to v1.0.0 (verifiable with
 `sha256sum -c revision/MANIFEST.sha256`).
 
@@ -24,19 +24,21 @@ outputs under `salidas/` are byte-identical to v1.0.0 (verifiable with
 - `CHANGELOG.md`.
 
 ### Changed
-- `README.md`: repository contents, environment note, short section on the
-  revision analyses, and DOI note; the existing list separators were restored.
-- `DATA_PROVENANCE.md`: section on the data used by the revision analyses.
+- `README.md`: repository title, associated manuscript, repository contents,
+  environment note, short section on the revision analyses, and DOI note; the
+  existing list separators were restored.
+- `DATA_PROVENANCE.md`: associated manuscript and section on the data used by
+  the revision analyses.
+- `CITATION.cff`: version 1.1.0, release date, concept DOI (all versions) and
+  associated manuscript (in preparation).
 
 ### Not changed
-- Licence, preregistration, experimental protocols, cached signals, lexical
-  resource and all v1.0.0 results. Citation metadata (`CITATION.cff`) are
-  unchanged until the associated manuscript is finalised.
+- Licence, authors, preregistration, experimental protocols, cached signals,
+  lexical resource and all v1.0.0 results.
 
 ## [1.0.0] — 2026-10-05
 
-Initial reproducibility package for the manuscript "Graded Disclosure for
-Privacy-Aware Parental Supervision: A Decision Framework with an Interpretable
-Fuzzy Policy": preregistration, experimental code, cached signal matrix, lexical
-resource and canonical outputs (`salidas/01_preregistered` to
-`salidas/07_policy_structure`). Archived at https://doi.org/10.5281/zenodo.23159753.
+Initial reproducibility package: preregistration, experimental code, cached
+signal matrix, lexical resource and canonical outputs
+(`salidas/01_preregistered` to `salidas/07_policy_structure`).
+Archived at https://doi.org/10.5281/zenodo.23159754.

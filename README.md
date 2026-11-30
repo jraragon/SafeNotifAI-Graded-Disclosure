@@ -1,8 +1,8 @@
-# Graded Disclosure for Privacy-Aware Parental Supervision
+# SafeNotifAI Graded Disclosure: Reproducibility Package
 
 Reproducibility package for the manuscript:
 
-**Graded Disclosure for Privacy-Aware Parental Supervision: A Decision Framework with an Interpretable Fuzzy Policy**
+**Characterising constrained information disclosure policies for automated content monitoring**
 
 This repository contains the experimental code, cached signal representation,
 preregistration material, and reported outputs supporting the analyses in the
@@ -133,5 +133,5 @@ This work was supported by the CRISIS project (PID2025-172325OB-C33), funded by 
 
 Citation metadata are provided in `CITATION.cff`.
 
-Persistent archive DOI: https://doi.org/10.5281/zenodo.23159753
-(the archived release is v1.0.0; v1.1.0 has not been archived yet).
+Persistent archive DOI (all versions): https://doi.org/10.5281/zenodo.23159753
+The version-specific DOI of each release is listed on its Zenodo record.

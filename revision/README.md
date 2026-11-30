@@ -3,7 +3,7 @@
 This directory adds a set of **exploratory, post hoc analyses** to the v1.0.0 reproducibility
 package. They reuse the same cached signals, the same OffendES labels and splits, and the same
 v1.0.0 modules (`fis.py`, `agregadores.py`, `metricas.py`, `decisivo.py`, ...). Apart from
-`README.md` and `DATA_PROVENANCE.md`, nothing in v1.0.0 has been modified: the preregistration,
+`README.md`, `DATA_PROVENANCE.md` and `CITATION.cff`, nothing in v1.0.0 has been modified: the preregistration,
 code, cached data and reported outputs under `salidas/` are byte-identical to v1.0.0.
 
 **Status of the evidence.** The only confirmatory result remains the preregistered comparison

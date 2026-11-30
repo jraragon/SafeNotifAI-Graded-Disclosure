@@ -1,7 +1,7 @@
 ﻿# Data provenance
 
 This repository is the reproducibility package accompanying the manuscript
-"Graded Disclosure for Privacy-Aware Parental Supervision: A Decision Framework with an Interpretable Fuzzy Policy".
+"Characterising constrained information disclosure policies for automated content monitoring".
 
 ## OffendES
 
